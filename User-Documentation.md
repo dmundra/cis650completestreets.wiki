@@ -15,7 +15,7 @@ The app was designed for Software Engineering class (CIS 650) at the University 
 
 # Installing App #
 
-The app can be download from the [source](http://code.google.com/p/cis650completestreets/source/checkout) tab. If you have the sdk setup with eclipse then you can import that application in eclipse and load it onto your developer phone. Another way of installing the app is following this [link](http://developer.android.com/guide/developing/tools/adb.html#move).
+The app can be download from the [source](https://github.com/dmundra/cis650completestreets/tree/master) tab. If you have the sdk setup with eclipse then you can import that application in eclipse and load it onto your developer phone. Another way of installing the app is following this [link](http://developer.android.com/guide/developing/tools/adb.html#move).
 
 # Using the Program #
 
